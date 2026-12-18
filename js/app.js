@@ -29,7 +29,7 @@ const clamp = (n, min, max) => Math.min(max, Math.max(min, n));
 const state = {
   songs: loadSongs(),
   settings: loadSettings(),
-  view: "library",
+  view: "simple",
   // song player
   song: null,
   startFrom: 0, // section the next Start begins at
@@ -808,7 +808,7 @@ function init() {
   bindSimple();
   bindEditor();
   renderAll();
-  show("library");
+  show("simple"); // the app opens on the Metronome tab
 
   const secure = location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1";
   if ("serviceWorker" in navigator && secure) navigator.serviceWorker.register("sw.js").catch(() => {});
