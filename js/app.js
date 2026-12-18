@@ -453,6 +453,7 @@ function renderSimple() {
   $("sPlay").classList.toggle("stop", state.simplePlaying);
   $("sBeats").value = String(state.settings.simpleBeats);
   $("sAccent").checked = state.settings.simpleAccent;
+  $("sFlash").checked = flashEnabled();
   renderDots($("sDots"), { beats: state.settings.simpleBeats, accents: "" }, -1);
 
   $("presets").replaceChildren(
@@ -553,6 +554,10 @@ function bindSimple() {
   $("sAccent").addEventListener("change", (e) => {
     state.settings.simpleAccent = e.target.checked;
     if (state.simpleOpts !== null) state.simpleOpts.accent = e.target.checked;
+    saveSettings(state.settings);
+  });
+  $("sFlash").addEventListener("change", (e) => {
+    state.settings.flash = e.target.checked;
     saveSettings(state.settings);
   });
   $("presetEdit").addEventListener("click", () => {

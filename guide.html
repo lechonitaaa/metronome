@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050505">
+  <title>Metronome – Guide</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script>document.documentElement.dataset.theme = (JSON.parse(localStorage.getItem("metronome.settings.v1") || "{}")).theme || "green";</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Metronome<span class="brand-dot">.</span></h1>
+    <div class="topbar-actions">
+      <select id="lang" class="lang-select" aria-label="Language"></select>
+      <a class="btn" href="./" data-i18n="guide.back">← Metronome</a>
+    </div>
+  </header>
+
+  <main class="guide-main">
+    <div data-lang="en">
+      <h1 class="guide-title">How to use the metronome</h1>
+      <p class="lead">This app is a metronome for songs that change tempo. The <strong>Metronome</strong> tab is a plain metronome, and the <strong>Songs</strong> tab plays a whole song with every tempo change, exactly on the bar line.</p>
+      <nav class="toc" aria-label="Contents">
+        <a href="#en-what">1. The two tabs</a>
+        <a href="#en-simple">2. The Metronome tab</a>
+        <a href="#en-songs">3. Create a song</a>
+        <a href="#en-play">4. Play a song</a>
+        <a href="#en-live">5. Jump between sections while playing</a>
+        <a href="#en-settings">6. Practice settings</a>
+        <a href="#en-big">7. Big screen</a>
+        <a href="#en-share">8. Share and backup</a>
+        <a href="#en-look">9. Colour and language</a>
+        <a href="#en-phone">10. On your phone</a>
+        <a href="#en-help">11. If something goes wrong</a>
+      </nav>
+
+      <section id="en-what" class="card">
+        <h2>1. The two tabs</h2>
+<ul>
+<li><strong>Metronome</strong>: pick a BPM and it runs until you stop it. Quick buttons let you jump to another tempo while it plays.</li>
+<li><strong>Songs</strong>: describe a song once as a list of sections (a number of bars and a tempo each). The click then follows the song by itself, with no gap when the tempo changes.</li>
+</ul>
+      </section>
+
+      <section id="en-simple" class="card">
+        <h2>2. The Metronome tab</h2>
+<ol>
+<li>The big number is the tempo in BPM. Change it with <strong>−5 −1 +1 +5</strong> or the slider (20 to 300).</li>
+<li><strong>Tap tempo</strong>: tap the button in rhythm, at least twice, and the BPM follows your taps (it averages the last 6). Stop for 2 seconds to start a new series.</li>
+<li><strong>Quick tempos</strong>: the buttons under the slider. Tap one while it plays and the tempo changes on the next beat. Press <strong>Edit</strong> to remove a tempo (tap it) or add your own (type a BPM and press Add, or add the current one). They are saved on your device.</li>
+<li><strong>Beats per bar</strong> (1 to 12) sets the dots; tick <strong>Stronger click on the first beat</strong> to hear where the bar starts.</li>
+<li><strong>Flash the screen on every beat</strong> is off by default. Tick it if you want a visual beat. It is the same setting as in the song player.</li>
+<li><strong>Start / Stop</strong> at the bottom. On a keyboard, <kbd>Space</kbd> does the same.</li>
+</ol>
+      </section>
+
+      <section id="en-songs" class="card">
+        <h2>3. Create a song</h2>
+<ol>
+<li>Open <strong>Songs</strong> and press <strong>+ New song</strong> (or <strong>Edit</strong> on an existing one).</li>
+<li>Give it a name and a <strong>count-in</strong> (0 to 4 bars of clicks before the song starts).</li>
+<li>Add the <strong>sections</strong> in the order they happen. For each one:
+<ul>
+<li><strong>Bars</strong>: how long it lasts.</li>
+<li><strong>BPM</strong>: the tempo at the start of the section.</li>
+<li><strong>Beats per bar</strong>: 4 for 4/4, 3 for 3/4… For 7/8 counted in eighths, use 7 and the tempo of the eighth note.</li>
+<li><strong>Ramp to BPM</strong> (optional): the tempo glides evenly to this value by the end of the section (accelerando or slowdown).</li>
+<li><strong>Accent groups</strong> (optional): for example <kbd>2+2+3</kbd> adds a medium click at the start of each group.</li>
+</ul></li>
+<li>Use ▲ ▼ to reorder, ⧉ to duplicate and ✕ to remove a section. The total length is shown at the top. Press <strong>Save</strong>.</li>
+</ol>
+<p class="tip">Tip: if you only know the song by ear, count the bars of each part while you listen, then fine-tune the BPM by playing along.</p>
+      </section>
+
+      <section id="en-play" class="card">
+        <h2>4. Play a song</h2>
+<ul>
+<li>Press <strong>Play</strong> on a song, then <strong>Start</strong>. After the count-in, the big display shows the <strong>section name</strong>, the <strong>bar</strong> (for example 3 / 8), the <strong>BPM</strong> and the <strong>beat dots</strong>.</li>
+<li>The <strong>Next</strong> box always shows what comes after. In the <strong>last bar before a change</strong> it lights up, with ▼ or ▲ and the new BPM, so nobody is surprised. The tempo then changes exactly on the bar line.</li>
+<li>The list shows every section with its length, tempo and start time. ▼ ▲ next to a time mark where the tempo goes down or up.</li>
+<li>The first click of each new section is higher, so you can hear the change (you can turn this off in Settings).</li>
+<li>The thin bar shows how far you are in the song.</li>
+</ul>
+      </section>
+
+      <section id="en-live" class="card">
+        <h2>5. Jump between sections while playing</h2>
+<ul>
+<li>Tap a section in the list: the song switches to it <strong>at the next bar line</strong>, with no gap and no count-in.</li>
+<li><strong>⏮ ⏭</strong> go to the previous or next section. Press several times to jump over several sections.</li>
+<li><strong>↻</strong> on a section repeats it until you switch it off, which is handy for practising a part.</li>
+<li>When the song is stopped, tapping a section chooses where Start begins.</li>
+</ul>
+<p>A <strong>Bluetooth pedal</strong> or a keyboard works too (most pedals behave like a keyboard):</p>
+<ul>
+<li><kbd>→</kbd> <kbd>↓</kbd> <kbd>Page Down</kbd>: next section</li>
+<li><kbd>←</kbd> <kbd>↑</kbd> <kbd>Page Up</kbd>: previous section</li>
+<li><kbd>Space</kbd>: start / stop</li>
+</ul>
+      </section>
+
+      <section id="en-settings" class="card">
+        <h2>6. Practice settings</h2>
+<p>Open <strong>Settings</strong> under the section list:</p>
+<ul>
+<li><strong>Volume</strong>.</li>
+<li><strong>Tempo</strong> (50 to 120 %): slows the whole song down to practise. It is never saved, so you always start at 100 %. The percentage turns orange when it is not 100.</li>
+<li><strong>Count-in</strong> for this song (0 to 4 bars).</li>
+<li><strong>Flash the screen on every beat</strong> (off by default) and <strong>Higher click on the first beat of a new section</strong>.</li>
+</ul>
+      </section>
+
+      <section id="en-big" class="card">
+        <h2>7. Big screen</h2>
+<p>Press <strong>Big screen</strong> at the top of the player to hide the section list and settings and show only the big display, to read it from a distance. Turn your phone sideways for the landscape layout. Press the button again to go back.</p>
+      </section>
+
+      <section id="en-share" class="card">
+        <h2>8. Share and backup</h2>
+<ul>
+<li>Songs are stored <strong>on this device only</strong>. If you clear the browser data, they disappear.</li>
+<li>Under <strong>Share &amp; backup</strong>, <strong>Export all songs</strong> saves a file. Send it to your bandmates: they press <strong>Import songs…</strong> and get the same songs and tempo maps. An imported song never overwrites one you already have.</li>
+</ul>
+      </section>
+
+      <section id="en-look" class="card">
+        <h2>9. Colour and language</h2>
+<ul>
+<li>The <strong>round colour ball</strong> in the header opens the colour choices. Your choice is remembered.</li>
+<li>The <strong>language</strong> menu switches between English, French and Russian.</li>
+</ul>
+      </section>
+
+      <section id="en-phone" class="card">
+        <h2>10. On your phone</h2>
+<ul>
+<li><strong>iPhone</strong>: in Safari, Share → <strong>Add to Home Screen</strong>. <strong>Android</strong>: browser menu → <strong>Install app</strong> or <strong>Add to Home screen</strong>. The app then opens like a normal app and works without internet.</li>
+<li>The screen stays on while a metronome is playing. If the phone locks anyway, the click may stop.</li>
+<li>On iPhone the silent switch should not mute the click (iOS 16.4 or later).</li>
+</ul>
+      </section>
+
+      <section id="en-help" class="card">
+        <h2>11. If something goes wrong</h2>
+<ul>
+<li><strong>No sound</strong>: open <strong>Songs</strong> and press <strong>Play a test sound</strong> in <strong>Sound check</strong>. Nothing? Turn the phone volume up, switch off silent mode, and make sure the phone is not connected to another speaker or headphones.</li>
+<li><strong>A message says the browser blocks the sound</strong>: press Start again; browsers only allow sound after a tap.</li>
+<li><strong>My songs are gone</strong>: the browser data was cleared, or you are on another device or browser. Import a backup file.</li>
+<li><strong>The app looks outdated after an update</strong>: close it completely and open it again (twice if needed).</li>
+</ul>
+      </section>
+    </div>
+
+    <div data-lang="fr">
+      <h1 class="guide-title">Comment utiliser le métronome</h1>
+      <p class="lead">Cette appli est un métronome pour les morceaux qui changent de tempo. L'onglet <strong>Métronome</strong> est un métronome simple, et l'onglet <strong>Morceaux</strong> joue un morceau entier avec chaque changement de tempo, exactement sur la barre de mesure.</p>
+      <nav class="toc" aria-label="Contents">
+        <a href="#fr-what">1. Les deux onglets</a>
+        <a href="#fr-simple">2. L'onglet Métronome</a>
+        <a href="#fr-songs">3. Créer un morceau</a>
+        <a href="#fr-play">4. Jouer un morceau</a>
+        <a href="#fr-live">5. Sauter entre les sections pendant la lecture</a>
+        <a href="#fr-settings">6. Réglages d'entraînement</a>
+        <a href="#fr-big">7. Grand écran</a>
+        <a href="#fr-share">8. Partage et sauvegarde</a>
+        <a href="#fr-look">9. Couleur et langue</a>
+        <a href="#fr-phone">10. Sur ton téléphone</a>
+        <a href="#fr-help">11. Si quelque chose ne va pas</a>
+      </nav>
+
+      <section id="fr-what" class="card">
+        <h2>1. Les deux onglets</h2>
+<ul>
+<li><strong>Métronome</strong> : choisis un BPM et il tourne jusqu'à ce que tu l'arrêtes. Des boutons rapides permettent de passer à un autre tempo pendant la lecture.</li>
+<li><strong>Morceaux</strong> : décris un morceau une fois sous forme de liste de sections (un nombre de mesures et un tempo chacune). Le clic suit ensuite le morceau tout seul, sans trou quand le tempo change.</li>
+</ul>
+      </section>
+
+      <section id="fr-simple" class="card">
+        <h2>2. L'onglet Métronome</h2>
+<ol>
+<li>Le grand nombre est le tempo en BPM. Change-le avec <strong>−5 −1 +1 +5</strong> ou le curseur (de 20 à 300).</li>
+<li><strong>Tap tempo</strong> : tape sur le bouton en rythme, au moins deux fois, et le BPM suit tes taps (moyenne des 6 derniers). Arrête-toi 2 secondes pour recommencer une série.</li>
+<li><strong>Tempos rapides</strong> : les boutons sous le curseur. Touches-en un pendant la lecture et le tempo change au temps suivant. Appuie sur <strong>Modifier</strong> pour en supprimer (touche-le) ou ajouter les tiens (tape un BPM puis Ajouter, ou ajoute le tempo actuel). Ils sont enregistrés sur ton appareil.</li>
+<li><strong>Temps par mesure</strong> (1 à 12) règle les points ; coche <strong>Clic plus fort sur le premier temps</strong> pour entendre le début de la mesure.</li>
+<li><strong>Faire clignoter l'écran à chaque temps</strong> est désactivé par défaut. Coche-le si tu veux un temps visuel. C'est le même réglage que dans le lecteur de morceaux.</li>
+<li><strong>Démarrer / Arrêter</strong> en bas. Au clavier, <kbd>Espace</kbd> fait pareil.</li>
+</ol>
+      </section>
+
+      <section id="fr-songs" class="card">
+        <h2>3. Créer un morceau</h2>
+<ol>
+<li>Ouvre <strong>Morceaux</strong> et appuie sur <strong>+ Nouveau morceau</strong> (ou <strong>Modifier</strong> sur un morceau existant).</li>
+<li>Donne-lui un nom et un <strong>décompte</strong> (0 à 4 mesures de clics avant le début).</li>
+<li>Ajoute les <strong>sections</strong> dans l'ordre où elles arrivent. Pour chacune :
+<ul>
+<li><strong>Mesures</strong> : sa durée.</li>
+<li><strong>BPM</strong> : le tempo au début de la section.</li>
+<li><strong>Temps par mesure</strong> : 4 pour du 4/4, 3 pour du 3/4… Pour du 7/8 compté en croches, mets 7 et le tempo de la croche.</li>
+<li><strong>Accélérer/ralentir jusqu'à</strong> (facultatif) : le tempo glisse régulièrement vers cette valeur à la fin de la section.</li>
+<li><strong>Groupes d'accents</strong> (facultatif) : par exemple <kbd>2+2+3</kbd> ajoute un clic moyen au début de chaque groupe.</li>
+</ul></li>
+<li>Utilise ▲ ▼ pour réordonner, ⧉ pour dupliquer et ✕ pour supprimer une section. La durée totale s'affiche en haut. Appuie sur <strong>Enregistrer</strong>.</li>
+</ol>
+<p class="tip">Astuce : si tu ne connais le morceau qu'à l'oreille, compte les mesures de chaque partie en écoutant, puis ajuste le BPM en jouant avec.</p>
+      </section>
+
+      <section id="fr-play" class="card">
+        <h2>4. Jouer un morceau</h2>
+<ul>
+<li>Appuie sur <strong>Jouer</strong> sur un morceau, puis <strong>Démarrer</strong>. Après le décompte, le grand écran affiche le <strong>nom de la section</strong>, la <strong>mesure</strong> (par exemple 3 / 8), le <strong>BPM</strong> et les <strong>points de temps</strong>.</li>
+<li>La case <strong>Ensuite</strong> montre toujours la suite. Dans la <strong>dernière mesure avant un changement</strong>, elle s'illumine, avec ▼ ou ▲ et le nouveau BPM, pour que personne ne soit surpris. Le tempo change alors exactement sur la barre de mesure.</li>
+<li>La liste montre chaque section avec sa durée, son tempo et son heure de début. ▼ ▲ à côté d'une heure indiquent que le tempo baisse ou monte.</li>
+<li>Le premier clic de chaque nouvelle section est plus aigu, pour entendre le changement (désactivable dans les réglages).</li>
+<li>La fine barre montre où tu en es dans le morceau.</li>
+</ul>
+      </section>
+
+      <section id="fr-live" class="card">
+        <h2>5. Sauter entre les sections pendant la lecture</h2>
+<ul>
+<li>Touche une section de la liste : le morceau y passe <strong>à la mesure suivante</strong>, sans trou ni décompte.</li>
+<li><strong>⏮ ⏭</strong> vont à la section précédente ou suivante. Appuie plusieurs fois pour en sauter plusieurs.</li>
+<li><strong>↻</strong> sur une section la répète jusqu'à ce que tu l'éteignes, pratique pour travailler une partie.</li>
+<li>Quand le morceau est à l'arrêt, toucher une section choisit où Démarrer commence.</li>
+</ul>
+<p>Une <strong>pédale Bluetooth</strong> ou un clavier fonctionne aussi (la plupart des pédales se comportent comme un clavier) :</p>
+<ul>
+<li><kbd>→</kbd> <kbd>↓</kbd> <kbd>Page suivante</kbd> : section suivante</li>
+<li><kbd>←</kbd> <kbd>↑</kbd> <kbd>Page précédente</kbd> : section précédente</li>
+<li><kbd>Espace</kbd> : démarrer / arrêter</li>
+</ul>
+      </section>
+
+      <section id="fr-settings" class="card">
+        <h2>6. Réglages d'entraînement</h2>
+<p>Ouvre <strong>Réglages</strong> sous la liste des sections :</p>
+<ul>
+<li><strong>Volume</strong>.</li>
+<li><strong>Tempo</strong> (50 à 120 %) : ralentit tout le morceau pour s'entraîner. Il n'est jamais enregistré, donc tu repars toujours à 100 %. Le pourcentage devient orange quand il n'est pas à 100.</li>
+<li><strong>Décompte</strong> de ce morceau (0 à 4 mesures).</li>
+<li><strong>Faire clignoter l'écran à chaque temps</strong> (désactivé par défaut) et <strong>Clic plus aigu sur le premier temps d'une nouvelle section</strong>.</li>
+</ul>
+      </section>
+
+      <section id="fr-big" class="card">
+        <h2>7. Grand écran</h2>
+<p>Appuie sur <strong>Grand écran</strong> en haut du lecteur pour masquer la liste des sections et les réglages et ne garder que le grand affichage, lisible de loin. Tourne ton téléphone sur le côté pour la mise en page paysage. Rappuie sur le bouton pour revenir.</p>
+      </section>
+
+      <section id="fr-share" class="card">
+        <h2>8. Partage et sauvegarde</h2>
+<ul>
+<li>Les morceaux sont enregistrés <strong>sur cet appareil uniquement</strong>. Si tu effaces les données du navigateur, ils disparaissent.</li>
+<li>Sous <strong>Partage et sauvegarde</strong>, <strong>Exporter tous les morceaux</strong> enregistre un fichier. Envoie-le au groupe : ils appuient sur <strong>Importer des morceaux…</strong> et retrouvent les mêmes morceaux et changements de tempo. Un morceau importé n'écrase jamais un morceau existant.</li>
+</ul>
+      </section>
+
+      <section id="fr-look" class="card">
+        <h2>9. Couleur et langue</h2>
+<ul>
+<li>La <strong>boule de couleur</strong> dans l'en-tête ouvre le choix des couleurs. Ton choix est mémorisé.</li>
+<li>Le menu <strong>langue</strong> permet de passer entre anglais, français et russe.</li>
+</ul>
+      </section>
+
+      <section id="fr-phone" class="card">
+        <h2>10. Sur ton téléphone</h2>
+<ul>
+<li><strong>iPhone</strong> : dans Safari, Partager → <strong>Sur l'écran d'accueil</strong>. <strong>Android</strong> : menu du navigateur → <strong>Installer l'application</strong> ou <strong>Ajouter à l'écran d'accueil</strong>. L'appli s'ouvre alors comme une appli normale et marche sans internet.</li>
+<li>L'écran reste allumé pendant la lecture. Si le téléphone se verrouille quand même, le clic peut s'arrêter.</li>
+<li>Sur iPhone, le bouton silencieux ne devrait pas couper le clic (iOS 16.4 ou plus).</li>
+</ul>
+      </section>
+
+      <section id="fr-help" class="card">
+        <h2>11. Si quelque chose ne va pas</h2>
+<ul>
+<li><strong>Pas de son</strong> : ouvre <strong>Morceaux</strong> et appuie sur <strong>Jouer un son de test</strong> dans <strong>Test du son</strong>. Rien ? Monte le volume du téléphone, désactive le mode silencieux et vérifie qu'il n'est pas connecté à une autre enceinte ou à un casque.</li>
+<li><strong>Un message dit que le navigateur bloque le son</strong> : appuie à nouveau sur Démarrer ; les navigateurs n'autorisent le son qu'après un toucher.</li>
+<li><strong>Mes morceaux ont disparu</strong> : les données du navigateur ont été effacées, ou tu es sur un autre appareil ou navigateur. Importe un fichier de sauvegarde.</li>
+<li><strong>L'appli semble ancienne après une mise à jour</strong> : ferme-la complètement et rouvre-la (deux fois si besoin).</li>
+</ul>
+      </section>
+    </div>
+
+    <div data-lang="ru">
+      <h1 class="guide-title">Как пользоваться метрономом</h1>
+      <p class="lead">Это метроном для песен, в которых меняется темп. Вкладка <strong>Метроном</strong> — обычный метроном, а вкладка <strong>Песни</strong> играет целую песню со всеми сменами темпа точно на границе такта.</p>
+      <nav class="toc" aria-label="Contents">
+        <a href="#ru-what">1. Две вкладки</a>
+        <a href="#ru-simple">2. Вкладка «Метроном»</a>
+        <a href="#ru-songs">3. Создать песню</a>
+        <a href="#ru-play">4. Играть песню</a>
+        <a href="#ru-live">5. Переход между частями во время игры</a>
+        <a href="#ru-settings">6. Настройки для репетиции</a>
+        <a href="#ru-big">7. Большой экран</a>
+        <a href="#ru-share">8. Обмен и резервная копия</a>
+        <a href="#ru-look">9. Цвет и язык</a>
+        <a href="#ru-phone">10. На телефоне</a>
+        <a href="#ru-help">11. Если что-то пошло не так</a>
+      </nav>
+
+      <section id="ru-what" class="card">
+        <h2>1. Две вкладки</h2>
+<ul>
+<li><strong>Метроном</strong>: выберите BPM, и он играет, пока вы его не остановите. Быстрые кнопки позволяют переключить темп прямо во время игры.</li>
+<li><strong>Песни</strong>: опишите песню один раз как список частей (у каждой своё число тактов и темп). Дальше щелчок сам идёт по песне, без пауз при смене темпа.</li>
+</ul>
+      </section>
+
+      <section id="ru-simple" class="card">
+        <h2>2. Вкладка «Метроном»</h2>
+<ol>
+<li>Большое число — это темп в BPM. Меняйте его кнопками <strong>−5 −1 +1 +5</strong> или ползунком (от 20 до 300).</li>
+<li><strong>Задать темп касаниями</strong>: касайтесь кнопки в ритме, минимум дважды, и BPM подстроится под вас (берётся среднее по последним 6 касаниям). Пауза в 2 секунды начинает новую серию.</li>
+<li><strong>Быстрый выбор темпа</strong>: кнопки под ползунком. Нажмите одну во время игры, и темп сменится на следующей доле. Кнопка <strong>Изменить</strong> позволяет удалить темп (нажмите на него) или добавить свой (введите BPM и нажмите «Добавить» или добавьте текущий). Они сохраняются на вашем устройстве.</li>
+<li><strong>Долей в такте</strong> (от 1 до 12) задаёт количество точек; отметьте <strong>Более сильный щелчок на первой доле</strong>, чтобы слышать начало такта.</li>
+<li><strong>Мигать экраном на каждую долю</strong> по умолчанию выключено. Включите, если хотите видеть ритм. Это та же настройка, что и в проигрывателе песен.</li>
+<li><strong>Старт / Стоп</strong> внизу. На клавиатуре то же делает <kbd>пробел</kbd>.</li>
+</ol>
+      </section>
+
+      <section id="ru-songs" class="card">
+        <h2>3. Создать песню</h2>
+<ol>
+<li>Откройте <strong>Песни</strong> и нажмите <strong>+ Новая песня</strong> (или <strong>Изменить</strong> у существующей).</li>
+<li>Укажите название и <strong>вступительный отсчёт</strong> (от 0 до 4 тактов щелчков перед началом).</li>
+<li>Добавьте <strong>части</strong> в том порядке, в котором они идут. Для каждой:
+<ul>
+<li><strong>Такты</strong>: сколько она длится.</li>
+<li><strong>BPM</strong>: темп в начале части.</li>
+<li><strong>Долей в такте</strong>: 4 для 4/4, 3 для 3/4… Для 7/8, которое считается восьмыми, поставьте 7 и темп восьмой.</li>
+<li><strong>Плавно до BPM</strong> (необязательно): темп равномерно скользит к этому значению к концу части (ускорение или замедление).</li>
+<li><strong>Группы акцентов</strong> (необязательно): например <kbd>2+2+3</kbd> добавляет средний щелчок в начале каждой группы.</li>
+</ul></li>
+<li>Кнопки ▲ ▼ меняют порядок, ⧉ дублирует, ✕ удаляет часть. Общая длительность показана вверху. Нажмите <strong>Сохранить</strong>.</li>
+</ol>
+<p class="tip">Совет: если вы знаете песню только на слух, считайте такты каждой части, пока слушаете, а затем уточните BPM, играя вместе с метрономом.</p>
+      </section>
+
+      <section id="ru-play" class="card">
+        <h2>4. Играть песню</h2>
+<ul>
+<li>Нажмите <strong>Играть</strong> у песни, затем <strong>Старт</strong>. После отсчёта на большом экране видны <strong>название части</strong>, <strong>такт</strong> (например 3 / 8), <strong>BPM</strong> и <strong>точки долей</strong>.</li>
+<li>Блок <strong>Дальше</strong> всегда показывает, что будет после. В <strong>последнем такте перед сменой</strong> он загорается, с ▼ или ▲ и новым BPM, чтобы никто не растерялся. Затем темп меняется точно на границе такта.</li>
+<li>Список показывает каждую часть с длительностью, темпом и временем начала. ▼ ▲ рядом со временем означают, что темп падает или растёт.</li>
+<li>Первый щелчок каждой новой части выше, чтобы вы слышали смену (можно отключить в настройках).</li>
+<li>Тонкая полоса показывает, как далеко вы продвинулись по песне.</li>
+</ul>
+      </section>
+
+      <section id="ru-live" class="card">
+        <h2>5. Переход между частями во время игры</h2>
+<ul>
+<li>Нажмите на часть в списке: песня перейдёт к ней <strong>со следующего такта</strong>, без паузы и без отсчёта.</li>
+<li><strong>⏮ ⏭</strong> — предыдущая и следующая часть. Нажмите несколько раз, чтобы перескочить через несколько частей.</li>
+<li><strong>↻</strong> у части повторяет её, пока вы не выключите, — удобно для разучивания.</li>
+<li>Когда песня остановлена, нажатие на часть выбирает, с чего начнётся «Старт».</li>
+</ul>
+<p>Работает также <strong>Bluetooth-педаль</strong> или клавиатура (большинство педалей ведут себя как клавиатура):</p>
+<ul>
+<li><kbd>→</kbd> <kbd>↓</kbd> <kbd>Page Down</kbd>: следующая часть</li>
+<li><kbd>←</kbd> <kbd>↑</kbd> <kbd>Page Up</kbd>: предыдущая часть</li>
+<li><kbd>Пробел</kbd>: старт / стоп</li>
+</ul>
+      </section>
+
+      <section id="ru-settings" class="card">
+        <h2>6. Настройки для репетиции</h2>
+<p>Откройте <strong>Настройки</strong> под списком частей:</p>
+<ul>
+<li><strong>Громкость</strong>.</li>
+<li><strong>Темп</strong> (от 50 до 120 %): замедляет всю песню для разучивания. Он никогда не сохраняется, поэтому вы всегда начинаете со 100 %. Процент становится оранжевым, если он не равен 100.</li>
+<li><strong>Вступительный отсчёт</strong> для этой песни (от 0 до 4 тактов).</li>
+<li><strong>Мигать экраном на каждую долю</strong> (по умолчанию выключено) и <strong>Более высокий щелчок на первой доле новой части</strong>.</li>
+</ul>
+      </section>
+
+      <section id="ru-big" class="card">
+        <h2>7. Большой экран</h2>
+<p>Нажмите <strong>Большой экран</strong> вверху проигрывателя, чтобы скрыть список частей и настройки и оставить только крупную информацию, которую видно издалека. Поверните телефон набок для альбомной раскладки. Нажмите кнопку снова, чтобы вернуться.</p>
+      </section>
+
+      <section id="ru-share" class="card">
+        <h2>8. Обмен и резервная копия</h2>
+<ul>
+<li>Песни хранятся <strong>только на этом устройстве</strong>. Если очистить данные браузера, они исчезнут.</li>
+<li>В разделе <strong>Обмен и резервная копия</strong> кнопка <strong>Экспортировать все песни</strong> сохраняет файл. Отправьте его участникам группы: они нажимают <strong>Импортировать песни…</strong> и получают те же песни и карты темпа. Импортированная песня никогда не заменяет уже существующую.</li>
+</ul>
+      </section>
+
+      <section id="ru-look" class="card">
+        <h2>9. Цвет и язык</h2>
+<ul>
+<li><strong>Круглый цветной шарик</strong> в шапке открывает выбор цвета. Ваш выбор запоминается.</li>
+<li>Меню <strong>языка</strong> переключает между английским, французским и русским.</li>
+</ul>
+      </section>
+
+      <section id="ru-phone" class="card">
+        <h2>10. На телефоне</h2>
+<ul>
+<li><strong>iPhone</strong>: в Safari «Поделиться» → <strong>На экран «Домой»</strong>. <strong>Android</strong>: меню браузера → <strong>Установить приложение</strong> или <strong>Добавить на главный экран</strong>. Тогда приложение открывается как обычное и работает без интернета.</li>
+<li>Экран остаётся включённым, пока играет метроном. Если телефон всё равно блокируется, щелчок может остановиться.</li>
+<li>На iPhone переключатель беззвучного режима не должен глушить щелчок (iOS 16.4 и новее).</li>
+</ul>
+      </section>
+
+      <section id="ru-help" class="card">
+        <h2>11. Если что-то пошло не так</h2>
+<ul>
+<li><strong>Нет звука</strong>: откройте <strong>Песни</strong> и нажмите <strong>Проиграть тестовый звук</strong> в разделе <strong>Проверка звука</strong>. Тишина? Прибавьте громкость телефона, выключите беззвучный режим и проверьте, что телефон не подключён к другой колонке или наушникам.</li>
+<li><strong>Сообщение, что браузер блокирует звук</strong>: нажмите «Старт» ещё раз; браузеры разрешают звук только после касания.</li>
+<li><strong>Мои песни пропали</strong>: данные браузера были очищены, или вы на другом устройстве или в другом браузере. Импортируйте файл резервной копии.</li>
+<li><strong>После обновления приложение выглядит старым</strong>: полностью закройте его и откройте снова (при необходимости дважды).</li>
+</ul>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="js/guide.js"></script>
+  <script data-goatcounter="https://jessikarafun.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,8 +1,8 @@
 // Offline support: serve the app from the cache and refresh it in the background.
 // Bump VERSION when the file list changes.
-const VERSION = "metronome-v2";
+const VERSION = "metronome-v3";
 const FILES = [
-  "./", "index.html", "css/style.css", "js/app.js", "js/player.js", "js/timeline.js", "js/store.js", "js/i18n.js",
+  "./", "index.html", "guide.html", "css/style.css", "js/guide.js", "js/app.js", "js/player.js", "js/timeline.js", "js/store.js", "js/i18n.js",
   "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png", "apple-touch-icon.png",
   "fonts/space-grotesk-latin-500-normal.woff2", "fonts/space-grotesk-latin-700-normal.woff2",
   "fonts/jetbrains-mono-latin-400-normal.woff2", "fonts/jetbrains-mono-latin-500-normal.woff2",

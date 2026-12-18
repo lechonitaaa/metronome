@@ -20,15 +20,16 @@
 
   <header class="topbar">
     <h1><span data-i18n="app.title">Metronome</span><span class="brand-dot">.</span></h1>
-    <div class="pickers">
+    <div class="topbar-actions">
+      <select id="lang" class="lang-select" aria-label="Language"></select>
       <div id="themeMenu" class="theme-menu"></div>
-      <select id="lang" aria-label="Language"></select>
+      <a class="btn" href="guide.html" target="_blank" rel="noopener"><span class="help-ico" aria-hidden="true">?</span> <span data-i18n="guide.link">Guide</span></a>
     </div>
   </header>
 
   <nav id="tabs" class="tabs">
+    <button id="tabSimple" class="tab" data-i18n="tab.simple">Metronome</button>
     <button id="tabSongs" class="tab" data-i18n="tab.songs">Songs</button>
-    <button id="tabSimple" class="tab" data-i18n="tab.simple">Simple metronome</button>
   </nav>
 
   <main>
@@ -56,17 +57,6 @@
             <input id="importFile" type="file" accept=".json,application/json" hidden>
           </label>
         </div>
-      </details>
-
-      <details class="card">
-        <summary data-i18n="guide.title">How it works</summary>
-        <ol class="guide">
-          <li data-i18n="guide.1"></li>
-          <li data-i18n="guide.2"></li>
-          <li data-i18n="guide.3"></li>
-          <li data-i18n="guide.4"></li>
-          <li data-i18n="guide.5"></li>
-        </ol>
       </details>
     </section>
 
@@ -101,6 +91,7 @@
           <select id="sBeats"></select>
         </label>
         <label class="check"><input id="sAccent" type="checkbox"> <span data-i18n="simple.accent"></span></label>
+        <label class="check"><input id="sFlash" type="checkbox"> <span data-i18n="player.flash"></span></label>
       </div>
       <div class="dock"><button id="sPlay" class="play"></button></div>
     </section>
