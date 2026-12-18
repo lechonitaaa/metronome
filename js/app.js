@@ -453,6 +453,7 @@ function renderSimple() {
   $("sPlay").classList.toggle("stop", state.simplePlaying);
   $("sBeats").value = String(state.settings.simpleBeats);
   $("sAccent").checked = state.settings.simpleAccent;
+  $("sChange").value = state.settings.simpleChange === "bar" ? "bar" : "beat";
   $("sFlash").checked = flashEnabled();
   renderDots($("sDots"), { beats: state.settings.simpleBeats, accents: "" }, -1);
 
@@ -497,6 +498,7 @@ async function simplePlay() {
     bpm: state.settings.simpleBpm,
     beats: state.settings.simpleBeats,
     accent: state.settings.simpleAccent,
+    changeOn: state.settings.simpleChange,
     lookahead: 0.12, // short, so a tempo change is heard quickly
     markChange: false,
   };
@@ -550,6 +552,11 @@ function bindSimple() {
     if (state.simpleOpts !== null) state.simpleOpts.beats = state.settings.simpleBeats;
     saveSettings(state.settings);
     renderSimple();
+  });
+  $("sChange").addEventListener("change", (e) => {
+    state.settings.simpleChange = e.target.value === "bar" ? "bar" : "beat";
+    if (state.simpleOpts !== null) state.simpleOpts.changeOn = state.settings.simpleChange;
+    saveSettings(state.settings);
   });
   $("sAccent").addEventListener("change", (e) => {
     state.settings.simpleAccent = e.target.checked;

@@ -11,7 +11,7 @@ offline once installed. No build step, no backend, no dependencies.
   (accelerando / ritardando).
 - **Stage display**: big section name, bar counter, BPM, beat dots. The next section is announced
   all through the current one; in the last bar before a change the box turns green and shows ▼ / ▲ and the new BPM.
-- **Metronome** tab (a plain metronome): pick a BPM, press Start, and tap one of your quick-tempo buttons (editable) while it plays, or tap the beat to set the BPM (tap tempo); the tempo changes on the next beat.
+- **Metronome** tab (a plain metronome): pick a BPM, press Start, and tap one of your quick-tempo buttons (editable) while it plays, or tap the beat to set the BPM (tap tempo); the tempo changes on the next beat or on the next bar, as you choose.
 - **Skip sections live**: a Bluetooth pedal or keyboard (→ ↓ Page Down = next, ← ↑ Page Up = previous, Space = start / stop) or the ⏮ ⏭ buttons switch section at the next bar line, with no gap.
 - **Big screen** mode for reading from a distance, also in landscape.
 - **Themes** chosen with a round swatch in the header: black and green (default), yellow, pink and purple, red. **Languages**: EN / FR / RU.

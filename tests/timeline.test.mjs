@@ -131,3 +131,27 @@ test("the simple metronome follows live tempo changes", () => {
   assert.equal(a.accent, "strong");
   assert.equal(b.accent, "weak");
 });
+
+test("simple metronome: a tempo change waits for the next bar when changeOn is bar", () => {
+  const opts = { bpm: 120, beats: 4, accent: true, changeOn: "bar" };
+  const gen = generateSimple(opts);
+  const bpms = [];
+  for (let i = 0; i < 8; i++) {
+    const ev = gen.next().value;
+    if (i === 1) opts.bpm = 60; // changed mid-bar
+    bpms.push(ev.bpm);
+  }
+  assert.deepEqual(bpms, [120, 120, 120, 120, 60, 60, 60, 60]);
+});
+
+test("simple metronome: a tempo change applies on the next beat by default", () => {
+  const opts = { bpm: 120, beats: 4, accent: true };
+  const gen = generateSimple(opts);
+  const bpms = [];
+  for (let i = 0; i < 4; i++) {
+    const ev = gen.next().value;
+    if (i === 1) opts.bpm = 60;
+    bpms.push(ev.bpm);
+  }
+  assert.deepEqual(bpms, [120, 120, 60, 60]);
+});

@@ -133,9 +133,11 @@ export function formatTime(seconds) {
 export function* generateSimple(opts) {
   let t = 0;
   let beat = 0;
+  let bpm = opts.bpm;
   for (;;) {
     if (beat >= opts.beats) beat = 0;
-    const bpm = opts.bpm;
+    // opts is read live: a new tempo is taken on the next beat, or only on the next bar line
+    if (opts.changeOn !== "bar" || beat === 0) bpm = opts.bpm;
     yield {
       kind: "beat", t, section: 0, bar: 1, bars: 1, beat, beats: opts.beats, bpm,
       accent: beat === 0 && opts.accent !== false ? "strong" : "weak", sectionStart: false,

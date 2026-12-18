@@ -87,12 +87,17 @@ export function saveSongs(songs) {
 // flash: the screen flashes on every beat; off by default
 const DEFAULT_SETTINGS = {
   volume: 0.9, flash: false, markChange: true, lang: null, theme: "green", stage: false,
-  presets: [60, 80, 100, 120, 140, 160], simpleBpm: 120, simpleBeats: 4, simpleAccent: true,
+  presets: [120, 140, 160, 180, 200, 220], simpleBpm: 120, simpleBeats: 4, simpleAccent: true, simpleChange: "bar",
 };
 
 export function loadSettings() {
   try {
-    return { ...DEFAULT_SETTINGS, ...JSON.parse(localStorage.getItem(SETTINGS_KEY) ?? "{}") };
+    const settings = { ...DEFAULT_SETTINGS, ...JSON.parse(localStorage.getItem(SETTINGS_KEY) ?? "{}") };
+    // Quick tempos used to start at 60: move anyone who never edited them to the new defaults.
+    if (Array.isArray(settings.presets) && settings.presets.join() === "60,80,100,120,140,160") {
+      settings.presets = [...DEFAULT_SETTINGS.presets];
+    }
+    return settings;
   } catch {
     return { ...DEFAULT_SETTINGS };
   }
